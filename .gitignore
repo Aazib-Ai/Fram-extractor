@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build
+build/
+dist/
+
+# Binaries
+bin/
+
+# Test output
+smoke_test/out/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
